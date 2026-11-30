@@ -16,5 +16,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
-  "private": true
+  "license": "MIT",
+"author": "Juan Ayala",
+"private": false
 }
