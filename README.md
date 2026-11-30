@@ -2,9 +2,24 @@
 
 **Open-source music player built with React Native and Expo.**
 
-AyalaMusic is an Android music player designed to provide a simple, modern and accessible listening experience through music streaming services and APIs.
+AyalaMusic is an independent Android music player designed to provide a simple, modern and accessible listening experience through music streaming services and APIs.
 
-The project is currently under development.
+This is an independent project in its early stages of development. It is not intended to compete with established music streaming platforms.
+
+## Download
+
+**AyalaMusic v1.0.0 is now available for Android!**
+
+[**Download AyalaMusic v1.0.0 (APK)**](https://github.com/JuanAyalaCO/AyalaMusic/releases/download/v1.0.0/AyalaMusic-v1.0.0.apk)
+
+[View all releases](https://github.com/JuanAyalaCO/AyalaMusic/releases)
+
+- Platform: Android
+- Version: 1.0.0
+- Package size: 64.8 MB
+- Format: APK
+
+An internet connection is required to discover and stream music.
 
 ## Features
 
@@ -94,7 +109,9 @@ Third-party dependencies, services, music, artwork and other external content ar
 
 ## Development status
 
-AyalaMusic is an ongoing open-source project. Features, architecture and supported music sources may change as development progresses.
+AyalaMusic v1.0.0 is the first public release.
+
+The project is still in its early stages. Features, architecture and supported music sources may change as development progresses.
 
 ## Contributing
 
